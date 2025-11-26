@@ -96,6 +96,7 @@ python SAXSier-v4.py
 **Purpose:** Primary analysis for SEC-SAXS chromatograms. Analyzes Radius of Gyration (Rg) and Molecular Weight (MW) across all frames.
 
 ### Key Features
+* **Auto-Unit Detection:** Detects if data is in nm⁻¹ and converts to Å⁻¹.
 * **Best File Detection:** Automatically identifies the frame with the highest total integral.
 * **Auto-Guinier:** Automatically searches for the optimal linear Guinier region.
 * **Peak Averaging:** Extracts and averages frames from the elution peak with error propagation.
@@ -127,6 +128,7 @@ python SAXSier-v4.py
 **Purpose:** In-depth analysis of a single scattering curve (usually the averaged peak file from Ragtime).
 
 ### Key Features
+* **Auto-Unit Detection:** Detects if data is in nm⁻¹ and converts to Å⁻¹.
 * **Guinier Analysis:** Calculates Rg and I(0).
 * **Molecular Weight (Vc):** Estimates MW using the Volume of Correlation method.
 * **P(r) Analysis (BIFT):** Bayesian Inverse Fourier Transform to calculate the Pair-Distance Distribution Function, Dmax, and Rg(real space).
@@ -154,6 +156,7 @@ python SAXSier-v4.py
 **Purpose:** Comparison, Superimposition, and Figure Generation.
 
 ### Key Features
+* **Auto-Unit Detection:** Detects if data is in nm⁻¹ and converts to Å⁻¹.
 * **Drag & Drop:** Easily load multiple `.dat` files to compare them.
 * **Superimpose:** One-click normalization by I(0) to overlay curves.
 * **Log-Log Toggle:** Quickly switch visualization modes.

@@ -59,6 +59,9 @@ Run the main launcher script to access all tools from a central hub:
 python SAXSier-v4.py
 ```
 
+<img width="612" height="740" alt="image" src="https://github.com/user-attachments/assets/e6e91a0b-1f9c-4c66-b62e-43e8ecd034df" />
+
+
 ---
 
 ## 2. SubMe (v3.6)
@@ -80,6 +83,11 @@ python SAXSier-v4.py
         * **Auto:** Click `Subtract Auto Baseline`.
         * **Manual:** Use the arrow buttons (`<<`, `<`, `>`, `>>`) to select two specific frames (`F1` and `F2`) that define the baseline. Click `Subtract Manual Baseline`.
 3.  **Output:** Files are saved in a new folder created in the parent directory (e.g., `SUB-Man-Avg-XX-YY` or `SUB-Auto-BL`).
+
+<img width="1112" height="890" alt="image" src="https://github.com/user-attachments/assets/0852f748-b5a0-48a4-b55a-1ebbd8618cde" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/36ffc032-a092-4f89-aec3-faa8c0e60e65" />
+
 
 ---
 
@@ -109,6 +117,9 @@ python SAXSier-v4.py
     * Enter `First frame` and `Last frame` of the peak.
     * Click `Extract & Average Peak`. This creates a high-quality averaged file in a `Peak-X` folder.
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/120e0858-09cd-4161-b78c-67c733222db1" />
+
+
 ---
 
 ## 4. Sexier (v7.2)
@@ -132,6 +143,9 @@ python SAXSier-v4.py
     * (Optional) Set `q_min` / `q_max` limits.
     * Click `Run BIFT`.
 5.  **Output:** All plots (PNG/SVG) and fit data (`.ift`, `.txt`) are saved automatically in a `_Sexier_out` folder.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7a793372-5421-4a9c-aad8-27c7229f54fd" />
+
 
 ---
 
@@ -160,6 +174,9 @@ python SAXSier-v4.py
         * **Comparison Curves** (Plots).
         * **Summary Table** (Excel-compatible text).
         * **Source Data** (Individual text files for replotting in Origin/Excel).
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6cd0df5e-f3ce-413c-a693-c7f2246bdef0" />
+
 
 ---
 

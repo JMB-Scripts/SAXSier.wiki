@@ -86,7 +86,8 @@ python SAXSier-v4.py
 
 <img width="1112" height="890" alt="image" src="https://github.com/user-attachments/assets/0852f748-b5a0-48a4-b55a-1ebbd8618cde" />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/36ffc032-a092-4f89-aec3-faa8c0e60e65" />
+<img width="1112" height="890" alt="image" src="https://github.com/user-attachments/assets/78cace86-f3c2-4321-b375-7ae6b86df6d7" />
+
 
 
 ---
@@ -118,7 +119,8 @@ python SAXSier-v4.py
     * Enter `First frame` and `Last frame` of the peak.
     * Click `Extract & Average Peak`. This creates a high-quality averaged file in a `Peak-X` folder.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/120e0858-09cd-4161-b78c-67c733222db1" />
+<img width="1712" height="964" alt="image" src="https://github.com/user-attachments/assets/42294090-3c21-48ac-8fd3-15b47fb98367" />
+
 
 
 ---
@@ -146,7 +148,8 @@ python SAXSier-v4.py
     * Click `Run BIFT`.
 5.  **Output:** All plots (PNG/SVG) and fit data (`.ift`, `.txt`) are saved automatically in a `_Sexier_out` folder.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7a793372-5421-4a9c-aad8-27c7229f54fd" />
+<img width="1712" height="964" alt="image" src="https://github.com/user-attachments/assets/bd74ff09-0b30-4433-a83d-ea2021007efa" />
+
 
 
 ---
@@ -178,7 +181,7 @@ python SAXSier-v4.py
         * **Summary Table** (Excel-compatible text).
         * **Source Data** (Individual text files for replotting in Origin/Excel).
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6cd0df5e-f3ce-413c-a693-c7f2246bdef0" />
+<img width="1712" height="1090" alt="image" src="https://github.com/user-attachments/assets/9e17e20a-bbcd-4c2a-b6f9-70ae2223e946" />
 
 
 ---

@@ -2,6 +2,8 @@
 
 **SAXSier** is a Python-based graphical software suite designed for the processing and analysis of Small-Angle X-ray Scattering (SAXS) data. It is particularly optimized for SEC-SAXS (Size-Exclusion Chromatography coupled SAXS) and high-throughput analysis.
 
+The idea is **"To view everything at a glance"**
+
 ## Table of Contents
 
 - [Overview](#overview)

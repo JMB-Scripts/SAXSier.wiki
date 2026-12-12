@@ -56,15 +56,15 @@ The suite is written in Python and uses the **PySide6** framework for the GUI an
 Run the main launcher script to access all tools from a central hub:
 
 ```bash
-python SAXSier-v4.py
+python SAXSier-v5.py
 ```
 
-<img width="612" height="740" alt="image" src="https://github.com/user-attachments/assets/e6e91a0b-1f9c-4c66-b62e-43e8ecd034df" />
+<img width="672" height="640" alt="image" src="https://github.com/user-attachments/assets/25d9a397-aeb7-4451-9df4-ee94214f4d28" />
 
 
 ---
 
-## 2. SubMe (v3.6)
+## 2. SubMe (v4)
 
 **Purpose:** Background/Buffer subtraction for SAXS profiles.
 
@@ -84,15 +84,13 @@ python SAXSier-v4.py
         * **Manual:** Use the arrow buttons (`<<`, `<`, `>`, `>>`) to select two specific frames (`F1` and `F2`) that define the baseline. Click `Subtract Manual Baseline`.
 3.  **Output:** Files are saved in a new folder created in the parent directory (e.g., `SUB-Man-Avg-XX-YY` or `SUB-Auto-BL`).
 
-<img width="1112" height="890" alt="image" src="https://github.com/user-attachments/assets/0852f748-b5a0-48a4-b55a-1ebbd8618cde" />
-
-<img width="1112" height="890" alt="image" src="https://github.com/user-attachments/assets/78cace86-f3c2-4321-b375-7ae6b86df6d7" />
+<img width="672" height="640" alt="image" src="https://github.com/user-attachments/assets/c106bd34-a0e3-4446-9a79-2568e8acaf1b" />
 
 
 
 ---
 
-## 3. Ragtime (v5.0)
+## 3. Ragtime (v6.0)
 
 **Purpose:** Primary analysis for SEC-SAXS chromatograms. Analyzes Radius of Gyration (Rg) and Molecular Weight (MW) across all frames.
 
@@ -119,13 +117,13 @@ python SAXSier-v4.py
     * Enter `First frame` and `Last frame` of the peak.
     * Click `Extract & Average Peak`. This creates a high-quality averaged file in a `Peak-X` folder.
 
-<img width="1712" height="964" alt="image" src="https://github.com/user-attachments/assets/42294090-3c21-48ac-8fd3-15b47fb98367" />
+<img width="1712" height="990" alt="image" src="https://github.com/user-attachments/assets/b11d6bf0-1e59-4023-855c-33afb0a9ba7e" />
 
 
 
 ---
 
-## 4. Sexier (v7.2)
+## 4. Sexier (v8.1)
 
 **Purpose:** In-depth analysis of a single scattering curve (usually the averaged peak file from Ragtime).
 
@@ -148,13 +146,13 @@ python SAXSier-v4.py
     * Click `Run BIFT`.
 5.  **Output:** All plots (PNG/SVG) and fit data (`.ift`, `.txt`) are saved automatically in a `_Sexier_out` folder.
 
-<img width="1712" height="964" alt="image" src="https://github.com/user-attachments/assets/bd74ff09-0b30-4433-a83d-ea2021007efa" />
+<img width="1812" height="1020" alt="image" src="https://github.com/user-attachments/assets/0335a393-a547-4de8-ae02-2d355cc7259a" />
 
 
 
 ---
 
-## 5. SAXSting (v5.0)
+## 5. SAXSting (v6.0)
 
 **Purpose:** Comparison, Superimposition, and Figure Generation.
 
@@ -181,7 +179,7 @@ python SAXSier-v4.py
         * **Summary Table** (Excel-compatible text).
         * **Source Data** (Individual text files for replotting in Origin/Excel).
 
-<img width="1712" height="1090" alt="image" src="https://github.com/user-attachments/assets/9e17e20a-bbcd-4c2a-b6f9-70ae2223e946" />
+<img width="1612" height="1060" alt="image" src="https://github.com/user-attachments/assets/70316b29-6c73-4c21-a637-7fd7ad177d26" />
 
 
 ---

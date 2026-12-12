@@ -84,7 +84,7 @@ python SAXSier-v5.py
         * **Manual:** Use the arrow buttons (`<<`, `<`, `>`, `>>`) to select two specific frames (`F1` and `F2`) that define the baseline. Click `Subtract Manual Baseline`.
 3.  **Output:** Files are saved in a new folder created in the parent directory (e.g., `SUB-Man-Avg-XX-YY` or `SUB-Auto-BL`).
 
-<img width="806" height="530" alt="image" src="https://github.com/user-attachments/assets/9d852b76-b4d0-40a7-8212-1779a040585e" />
+<img width="756" height="495" alt="image" src="https://github.com/user-attachments/assets/1be309aa-a6e9-40f5-9cdf-5230113875fb" />
 
 
 
